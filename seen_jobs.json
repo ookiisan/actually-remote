@@ -2490,5 +2490,16 @@
     "title": "Website & App Tester | Remote, freelancerNewParaguay",
     "fit_score": 7,
     "alerted": true
+  },
+  "https://angel.co/jobs/4924430-product-manager-2-source2pay": {
+    "first_seen": "2026-11-29T13:53:15.391279",
+    "company": "Vaultoro",
+    "title": "Product Manager 2, Source2Pay",
+    "fit_score": 8,
+    "alerted": true
+  },
+  "https://www.fivetran.com/careers/job?gh_jid=7818210003": {
+    "status": "skipped_location",
+    "title": "Senior Product Manager, Orchestration"
   }
 }
