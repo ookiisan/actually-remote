@@ -2501,5 +2501,23 @@
   "https://www.fivetran.com/careers/job?gh_jid=7818210003": {
     "status": "skipped_location",
     "title": "Senior Product Manager, Orchestration"
+  },
+  "https://jobs.ashbyhq.com/cleo-2/e728fd47-5f62-4030-85b8-12f99d21b2ad": {
+    "status": "skipped_location",
+    "title": "Lead Product Manager, SpendUnited States"
+  },
+  "https://angel.co/jobs/5041924-product-manager": {
+    "first_seen": "2026-12-01T23:19:13.498116",
+    "company": "Colony",
+    "title": "Product Manager",
+    "fit_score": 9,
+    "alerted": true
+  },
+  "https://angel.co/jobs/4970852-product-manager-ii-dish-business": {
+    "first_seen": "2026-12-01T23:19:29.234518",
+    "company": "Colony",
+    "title": "Product Manager II - DISH Business",
+    "fit_score": 9,
+    "alerted": true
   }
 }
