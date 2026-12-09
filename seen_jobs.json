@@ -2523,5 +2523,9 @@
   "https://job-boards.greenhouse.io/alpaca/jobs/6277380004": {
     "status": "ai_failed",
     "title": "Project Manager - IndiaNewRemote - India"
+  },
+  "https://job-boards.greenhouse.io/gitlab/jobs/8970804002": {
+    "status": "skipped_location",
+    "title": "Quality Assurance EngineerNewBangalore, India"
   }
 }
