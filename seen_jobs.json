@@ -2527,5 +2527,12 @@
   "https://job-boards.greenhouse.io/gitlab/jobs/8970804002": {
     "status": "skipped_location",
     "title": "Quality Assurance EngineerNewBangalore, India"
+  },
+  "https://www.loom.com/company/careers/details/30507": {
+    "first_seen": "2026-12-10T20:26:00.528246",
+    "company": "Loom",
+    "title": "Principal Forward Deployed Product Manager",
+    "fit_score": 7,
+    "alerted": true
   }
 }
