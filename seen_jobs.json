@@ -2534,5 +2534,27 @@
     "title": "Principal Forward Deployed Product Manager",
     "fit_score": 7,
     "alerted": true
+  },
+  "https://careers.fyul.com/jobs/8856504-senior-erp-accounting-project-manager": {
+    "first_seen": "2026-12-11T21:34:36.594770",
+    "company": "Printify",
+    "title": "Senior ERP / Accounting Project Manager",
+    "fit_score": 4,
+    "alerted": false
+  },
+  "https://job-boards.greenhouse.io/reddit/jobs/8434353": {
+    "status": "skipped_location",
+    "title": "Lead GTM Enablement Program Manager Chicago, IL"
+  },
+  "https://job-boards.greenhouse.io/reddit/jobs/8415027": {
+    "status": "skipped_location",
+    "title": "Senior Product Manager, GTM Automation Chicago, IL"
+  },
+  "https://apply.remote.com/jobs/61f41f76-0a72-48c9-944b-93d3e6acfd74": {
+    "first_seen": "2026-12-11T21:35:14.979405",
+    "company": "Remote",
+    "title": "Senior Project Manager - Implementation",
+    "fit_score": 7,
+    "alerted": true
   }
 }
