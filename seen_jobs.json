@@ -2556,5 +2556,19 @@
     "title": "Senior Project Manager - Implementation",
     "fit_score": 7,
     "alerted": true
+  },
+  "https://job-boards.greenhouse.io/sourcegraph91/jobs/6278329004": {
+    "first_seen": "2026-12-12T20:16:44.524395",
+    "company": "Sourcegraph",
+    "title": "Product Manager [IC5] Remote Apply for position",
+    "fit_score": 8,
+    "alerted": true
+  },
+  "https://www.getstoryteller.com/careers/client-delivery-manager": {
+    "first_seen": "2026-12-12T20:17:02.678134",
+    "company": "Storyteller",
+    "title": "Client Delivery ManagerUnited States",
+    "fit_score": 7,
+    "alerted": true
   }
 }
