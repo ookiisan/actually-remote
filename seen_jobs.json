@@ -2570,5 +2570,24 @@
     "title": "Client Delivery ManagerUnited States",
     "fit_score": 7,
     "alerted": true
+  },
+  "https://boards.greenhouse.io/figma/jobs/6282558004?gh_jid=6282558004": {
+    "first_seen": "2026-12-13T19:37:46.948580",
+    "company": "Visly",
+    "title": "Product Manager, Wayfinding",
+    "fit_score": 7,
+    "alerted": true
+  },
+  "https://www.webfx.com/careers/jobs/0ad19a3d-9af8-405a-a0ab-1af9c3de1d75/": {
+    "status": "skipped_location",
+    "title": "Jr. Copy Project Manager"
+  },
+  "https://jobs.y.uno/jobs/747350-corporate-it-manager-qatar": {
+    "status": "skipped_location",
+    "title": "Corporate IT Manager (Qatar)Doha"
+  },
+  "https://www.fivetran.com/careers/job?gh_jid=8230284003": {
+    "status": "skipped_location",
+    "title": "Technical Program Manager, Reliability"
   }
 }
