@@ -2603,5 +2603,16 @@
     "title": "Project Manager - LATAMtags.newRemote - Americas",
     "fit_score": 9,
     "alerted": true
+  },
+  "https://www.loom.com/company/careers/details/31398": {
+    "first_seen": "2026-12-17T11:20:24.587075",
+    "company": "Loom",
+    "title": "Principal Product Manager, Atlassian Guard",
+    "fit_score": 5,
+    "alerted": false
+  },
+  "https://www.loom.com/company/careers/details/32256": {
+    "status": "ai_failed",
+    "title": "Principal Forward Deployed Product Manager (Remote UK)"
   }
 }
