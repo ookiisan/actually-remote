@@ -2614,5 +2614,26 @@
   "https://www.loom.com/company/careers/details/32256": {
     "status": "ai_failed",
     "title": "Principal Forward Deployed Product Manager (Remote UK)"
+  },
+  "https://careers.phorest.com/jobs/8888432-associate-qa-engineer-graduate": {
+    "first_seen": "2026-12-18T10:53:10.758054",
+    "company": "Phorest",
+    "title": "Associate QA Engineer - Graduate",
+    "fit_score": 3,
+    "alerted": false
+  },
+  "https://job-boards.greenhouse.io/planetlabs/jobs/8497191": {
+    "first_seen": "2026-12-18T10:53:23.510815",
+    "company": "Planet",
+    "title": "Program Manager, Germany D&INewGermany, Remote",
+    "fit_score": 6,
+    "alerted": false
+  },
+  "https://job-boards.greenhouse.io/planetlabs/jobs/8498543": {
+    "first_seen": "2026-12-18T10:53:29.544703",
+    "company": "Planet",
+    "title": "USG Program ManagerNewArlington, VA",
+    "fit_score": 6,
+    "alerted": false
   }
 }
