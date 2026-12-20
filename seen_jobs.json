@@ -2635,5 +2635,27 @@
     "title": "USG Program ManagerNewArlington, VA",
     "fit_score": 6,
     "alerted": false
+  },
+  "https://boards.greenhouse.io/figma/jobs/6298084004?gh_jid=6298084004": {
+    "first_seen": "2026-12-20T10:30:53.463573",
+    "company": "Visly",
+    "title": "Technical Program Manager, Business Systems",
+    "fit_score": 7,
+    "alerted": true
+  },
+  "https://boards.greenhouse.io/figma/jobs/6290543004?gh_jid=6290543004": {
+    "first_seen": "2026-12-20T10:31:03.896845",
+    "company": "Visly",
+    "title": "HRIS Program Manager, Integrations",
+    "fit_score": 3,
+    "alerted": false
+  },
+  "https://www.fivetran.com/careers/job?gh_jid=8223785003": {
+    "status": "skipped_location",
+    "title": "Developer Experience Program Manager"
+  },
+  "https://www.fivetran.com/careers/job?gh_jid=8225843003": {
+    "status": "skipped_location",
+    "title": "Staff Product Manager, Hybrid Deployment"
   }
 }
