@@ -2661,5 +2661,23 @@
   "https://www.awin.com/gb/careers/vacancies/8229999003": {
     "status": "skipped_location",
     "title": "Project Manager (Program Management) (f/m/d)"
+  },
+  "https://jobs.crazygames.com/o/product-manager-game-discovery": {
+    "first_seen": "2026-12-22T12:18:46.940192",
+    "company": "Crazy Games",
+    "title": "Product Manager Game Discovery",
+    "fit_score": 7,
+    "alerted": true
+  },
+  "https://jobs.crazygames.com/o/product-manager-monetization-1": {
+    "first_seen": "2026-12-22T12:18:54.341324",
+    "company": "Crazy Games",
+    "title": "Product Manager Monetization",
+    "fit_score": 6,
+    "alerted": false
+  },
+  "https://ebury.com/company/careers/job?gh_jid=5080645101": {
+    "status": "skipped_location",
+    "title": "Product Manager - Application Ledger"
   }
 }
