@@ -2683,5 +2683,12 @@
   "https://jobs.ashbyhq.com/paddle/0c66bf21-3296-419c-aa5e-a689e3d8ba4e": {
     "status": "skipped_location",
     "title": "ProductSenior Product Manager (Seller Risk)UK, Ireland"
+  },
+  "https://job-boards.greenhouse.io/shopfully/jobs/8485415": {
+    "first_seen": "2026-12-26T11:21:29.586815",
+    "company": "Shopfully",
+    "title": "Senior Product Manager - Ad SupplyNewItaly",
+    "fit_score": 4,
+    "alerted": false
   }
 }
