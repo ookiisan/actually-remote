@@ -2698,5 +2698,12 @@
   "https://ebury.com/company/careers/job?gh_jid=5087940101": {
     "status": "skipped_location",
     "title": "Senior Product Manager - Money Flows"
+  },
+  "https://jobs.lingokids.com/jobs/8949107-senior-product-manager": {
+    "first_seen": "2026-12-31T12:48:06.101853",
+    "company": "Lingokids",
+    "title": "Senior Product Manager",
+    "fit_score": 6,
+    "alerted": false
   }
 }
